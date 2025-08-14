@@ -1,0 +1,279 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+DE+Grund:wght@100..400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+*::-webkit-scrollbar {
+    width: 16px;
+}
+
+  *::-webkit-scrollbar-track {
+    background: #3e3e3e;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 3px solid #ffffff;
+  }
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background-image: linear-gradient(to bottom right, rgb(76, 26, 205), rgb(235, 21, 107), rgb(144, 72, 196));
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    background-color: #00000083;
+    backdrop-filter: blur(10px);
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+    padding: 1.25rem;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.navpad {
+    padding-bottom: 8rem;
+}
+
+ul {
+    border: 0.125rem solid var(rgb(255, 255, 255));
+    padding: 0.625rem 0.938rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+li {
+    color: white;
+}
+
+li a {
+    color: white;
+    text-decoration: none;
+}
+
+a {
+    color: black;
+}
+
+nav ul li a:hover {
+    color: #ff68cf;
+}
+
+div ul li a:hover {
+    color: #ce3dff;
+}
+.padding-nav-flex{
+    padding-bottom: 7rem;
+}
+button {
+    border: 0.125rem solid black;
+    background-color: #ffffffd3;
+    border-radius: 0.625rem 0.938rem;
+    padding: 0.625rem 0.938rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: black;
+    cursor: pointer;
+    transition: 0.6s;
+}
+
+.home-content {
+    padding: 2rem 5rem;
+    display: flex;
+    align-items: center;
+    height: 70vh;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.home-container {
+    max-width: 400px;
+}
+
+.home-container h1 {
+    color: #fff;
+    font-size: 4rem;
+    padding-bottom: 1.5rem;
+}
+
+.home-container p {
+    color: #fff;
+    padding-bottom: 1.25rem;
+}
+
+button a {
+    text-decoration: none;
+    color: black;
+}
+
+.logo {
+    margin-top: 5%;
+}
+
+.logo_icon {
+    width: 20rem;
+    height: 20rem;
+    background-color: #fff;
+    background-image: url("https://kiru-i.github.io/Kelompok-2-Web-Statis/Img/ig.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 100%;
+    justify-items: center;
+}
+
+.logo_border {
+    border: 0.5rem black solid;
+    border-radius: 100%;
+}
+.instagram-icon {
+    font-size: 24px;
+    color: #ce3dff
+    transition #ce3dff 0.3s ease; 
+}
+
+.instagram-icon a:hover {
+    color: #ce3dff;
+}
+
+@media (max-width: 1024px) {
+    .home-content {
+        padding: 2rem 2rem;
+        flex-direction: column;
+    }
+
+    .home-container h1 {
+        font-size: 3.5rem;
+    }
+
+    .logo_icon {
+        width: 15rem;
+        height: 15rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .home-container h1 {
+        font-size: 3rem;
+    }
+
+    button {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 680px) {
+    body {
+        min-height: 60rem;
+    }
+    nav{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 10px;
+        padding: 0;
+        text-align: center;
+        justify-content: space-around;
+    }
+    .jarak{
+        border-bottom: white solid 2px;
+        grid-column: span 2;
+        display: flex;
+        justify-content: space-around;
+        padding: 0.5rem;
+    }
+    .nav2{
+        grid-column: span 2;
+        display: flex;
+        justify-content: space-around;
+        padding: 0.5rem;
+    }
+    .home-content {
+        padding: 2rem 1rem;
+        flex-direction: column;
+    }
+
+    .home-container h1 {
+        font-size: 2.5rem;
+    }
+
+    .logo_icon {
+        width: 12rem;
+        height: 12rem;
+    }
+
+    button {
+        padding: 0.5rem 0.75rem;
+        font-size: 1rem;
+    }
+}
+@media screen and (max-width: 480px) {
+    
+    nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); 
+        grid-gap: 10px;  
+        padding: 0;
+        text-align: center;
+        justify-content: space-around;
+    }
+    .jarak{
+        grid-column: span 2;
+        display: flex;
+        justify-content: space-around; 
+    }
+    .nav2{
+        grid-column: span 2; 
+        display: flex;
+        justify-content: space-around;
+    }
+    nav ul li {
+        margin-bottom: 0.5rem;
+    }
+}
+    @media screen and (max-width: 406px){
+        
+        nav {
+            display: grid;  
+            grid-column: span 2;
+            grid-gap: 10px; 
+            padding: 0;
+            text-align: center;
+            justify-content: space-around;
+        }
+        .jarak li:nth-child(1), .jarak li:nth-child(2),
+        .jarak li:nth-child(3), .jarak li:nth-child(4) {
+            display: inline-block;
+            width: 40%;
+        }
+        .nav2 li {
+            grid-column: span 2;
+            justify-content: space-around;
+            margin-left: 7%;
+        }
+        nav ul li {
+            margin-bottom: 0.5rem;
+        }
+        .home-content{
+            height: 80vh;
+        }
+        .padding-nav-flex{
+            padding-bottom: 10rem;
+        }
+    }
